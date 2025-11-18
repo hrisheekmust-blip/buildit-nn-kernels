@@ -1,0 +1,34 @@
+========================================
+BuildIt Neural Network Kernels Benchmark
+========================================
+
+=== Benchmark 1: ReLU Loop Unrolling ===
+Comparing unrolled code vs loop for small arrays
+
+Small array (size 10) - Unrolled: 0.0042 μs
+Result: Loop unrolling eliminates loop overhead
+
+=== Benchmark 2: Loop Fusion ===
+Comparing fused vs unfused operations for large arrays
+
+Large array (size 10000):
+  Fused (1 pass):   1.8957 μs
+  Unfused (2 pass): 3.7614 μs
+
+Speedup: 1.98x faster
+Result: Loop fusion reduces memory traffic and improves cache locality
+
+=== Benchmark 3: Size-Based Specialization ===
+Demonstrating different optimizations for different sizes
+
+Small array (size 10):    0.0051 μs
+Large array (size 10000): 1.7750 μs
+
+Result: BuildIt generates specialized code for each size
+  - Small: Unrolled (no loop overhead)
+  - Large: Loop-based (efficient for variable sizes)
+
+========================================
+Benchmark Complete
+========================================
+

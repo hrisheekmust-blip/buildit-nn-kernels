@@ -1,4 +1,19 @@
-build/*
+# Build artifacts
+build/
+*.o
+*.a
+
+# Executables
+sample_relu
+sample_add_relu
+benchmark
+
+# Editor files
+.vscode/
+.cursor/
 *.swp
-scratch/*
-Makefile.inc
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
